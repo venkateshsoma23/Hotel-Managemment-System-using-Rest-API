@@ -70,7 +70,7 @@ server.port=8080
 
 ---
 
-# 🖥 PREREQUISITES
+# PREREQUISITES
 
 - Java JDK 17+
 - PostgreSQL 15+
@@ -80,7 +80,7 @@ server.port=8080
 
 ---
 
-# 🗄 DATABASE SETUP
+# DATABASE SETUP
 
 Create a PostgreSQL database named `hotel_db`:
 
